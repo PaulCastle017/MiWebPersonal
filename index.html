@@ -561,6 +561,39 @@
     color: var(--text-secondary);
   }
 
+  /* ============ EXPERIENCE ============ */
+  .exp-item {
+    display: flex;
+    gap: 28px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+  }
+  .exp-item:last-child { border-bottom: none; }
+  .exp-year {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    color: var(--green-primary);
+    min-width: 120px;
+    padding-top: 3px;
+  }
+  .exp-content h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .exp-content .exp-company {
+    font-size: 0.9rem;
+    color: var(--green-dim);
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  .exp-content p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
   /* ============ CONTACT ============ */
   #contacto { background: var(--bg-secondary); }
   .contact-grid {
@@ -697,6 +730,7 @@
     .stat-card { padding: 18px 12px; }
     .stat-number { font-size: 1.3rem; }
     .edu-item { flex-direction: column; gap: 8px; }
+    .exp-item { flex-direction: column; gap: 8px; }
   }
 </style>
 </head>
@@ -823,6 +857,26 @@
             </div>
           </div>
         </div>
+
+        <div class="edu-timeline" style="margin-top: 40px;">
+          <div class="section-label">Experiencia laboral</div>
+          <div class="exp-item">
+            <div class="exp-year">Feb 2026 — May 2026</div>
+            <div class="exp-content">
+              <h3>Diseñador y Desarrollador Web</h3>
+              <div class="exp-company">CyberCórdoba S.L.</div>
+              <p>Desarrollo y diseño de aplicaciones web cuyo funcionamiento se basa en la integración de APIs de inteligencia artificial, optimizando procesos y mejorando la eficiencia en plazos reducidos.</p>
+            </div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-year">Mar 2025 — Jun 2025</div>
+            <div class="exp-content">
+              <h3>Técnico en ASIR (Prácticas)</h3>
+              <div class="exp-company">TANGRAMBMP Soluciones Y Servicios S.L.</div>
+              <p>Desarrollo de aplicaciones web con Python y Django. Administración y mantenimiento de sistemas Linux. Creación y automatización de scripts para optimizar tareas del sistema.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -933,11 +987,11 @@
     <div class="contact-grid">
       <div class="fade-in">
         <div class="contact-info-cards">
-          <a href="/cdn-cgi/l/email-protection#671706120b14040614000b021d565f27000a060e0b4904080a" class="contact-card">
+          <a href="mailto:paulscasglez18@gmail.com" class="contact-card">
             <div class="contact-card-icon">✉️</div>
             <div>
               <div class="contact-card-label">Email</div>
-              <div class="contact-card-value"><span class="__cf_email__" data-cfemail="ed9d8c98819e8e8c9e8a818897dcd5ad8a808c8481c38e8280">[email&#160;protected]</span></div>
+              <div class="contact-card-value">paulscasglez18@gmail.com</div>
             </div>
           </a>
           <a href="tel:+34622018158" class="contact-card">
@@ -947,11 +1001,11 @@
               <div class="contact-card-value">622 01 81 58</div>
             </div>
           </a>
-          <a href="https://www.unsitiogenial.es" target="_blank" rel="noopener" class="contact-card">
+          <a href="https://paulcastle017.github.io/MiWebPersonal/" target="_blank" rel="noopener" class="contact-card">
             <div class="contact-card-icon">🌍</div>
             <div>
               <div class="contact-card-label">Web</div>
-              <div class="contact-card-value">www.unsitiogenial.es</div>
+              <div class="contact-card-value">paulcastle017.github.io/MiWebPersonal</div>
             </div>
           </a>
           <div class="contact-card">
@@ -1001,7 +1055,7 @@
 <!-- FOOTER -->
 <footer>
   <p>&copy; 2026 Pablo Castillo González · Desarrollado con <span style="color:var(--green-primary);">&#9889;</span> desde Córdoba</p>
-  <p style="margin-top:8px;"><a href="https://www.unsitiogenial.es" target="_blank" rel="noopener">www.unsitiogenial.es</a></p>
+  <p style="margin-top:8px;"><a href="https://paulcastle017.github.io/MiWebPersonal/" target="_blank" rel="noopener">paulcastle017.github.io/MiWebPersonal</a></p>
 </footer>
 
 <!-- EmailJS SDK -->
